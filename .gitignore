@@ -1,0 +1,63 @@
+# =========================
+# Maven (build)
+# =========================
+target/
+*.war
+*.ear
+
+# =========================
+# Eclipse
+# =========================
+.metadata/
+.classpath
+.project
+.settings/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Sistema Operacional
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDEs adicionais
+# =========================
+.idea/
+*.iml
+.vscode/
+
+# =========================
+# Arquivos temporários
+# =========================
+*.tmp
+*.swp
+*~
+
+# =========================
+# Deploy / Servidores
+# =========================
+servers/
+wtpwebapps/
+tmp/
+
+# =========================
+# Configurações sensíveis
+# =========================
+.env
+*.env
+persistence.xml
+*persistence.xml
+
+# Banco / credenciais locais
+db.properties
+database.properties
+
+# =========================
+# Arquivos JSF/PrimeFaces (gerados em runtime)
+# =========================
+javax.faces.STATE_SAVING_METHOD
