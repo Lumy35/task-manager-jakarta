@@ -5,6 +5,7 @@ import java.util.List;
 
 import com.lumy35.erp.model.Member;
 
+import jakarta.inject.Inject;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.TypedQuery;
 import jakarta.persistence.criteria.CriteriaBuilder;
@@ -15,6 +16,7 @@ public class Members implements Serializable {
 	
 	private static final long serialVersionUID = 1L;
 	
+	@Inject
 	private EntityManager manager;
 	
 	public Members() {}

@@ -6,6 +6,7 @@ import java.util.UUID;
 
 import com.lumy35.erp.model.Task;
 
+import jakarta.inject.Inject;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.TypedQuery;
 
@@ -13,6 +14,7 @@ public class Tasks implements Serializable {
 
 	private static final long serialVersionUID = 1L;
 	
+	@Inject
 	private EntityManager manager;
 	
 	public Tasks() {}

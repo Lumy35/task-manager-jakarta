@@ -14,6 +14,8 @@ import jakarta.persistence.Persistence;
 public class CamadaPersistencia {
 
 	public static void main(String[] args) {
+		// Classe para testar a camada de persistência
+		
 		EntityManagerFactory factory = Persistence.createEntityManagerFactory("TaskManager");
 		EntityManager manager = factory.createEntityManager();
 		
@@ -27,7 +29,7 @@ public class CamadaPersistencia {
 		List<Member> listaDeMembers = members.pesquisar("");
 		List<Task> listaDeTasks = tasks.pesquisar("");
 		System.out.println(listaDeTasks);
-		
+		System.out.println(listaDeMembers);		
 		
 		//Cria um Member
 		Member member = new Member();
@@ -36,8 +38,6 @@ public class CamadaPersistencia {
 		
 		//Salva Member
 		Member savedMember = members.guardar(member);
-		
-		System.out.println(listaDeMembers);
 		
 		//Cria uma Task
 		Task task = new Task();
